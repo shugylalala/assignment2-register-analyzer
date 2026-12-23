@@ -40,7 +40,7 @@ The effective address is base + index × scale + displacement. The scale is 8 be
 ![memory 3](docs/screenshots/Screenshot%202026-12-23%20at%2021.38.25.png)
 ![fifth element](docs/screenshots/Screenshot%202026-12-23%20at%2021.38.44.png)
 ![memory check](docs/screenshots/Screenshot%202026-12-23%20at%2021.44.49.png)
-![memory addressing results](docs/screenshots/Screenshot%2026-12-23%at%21.49.35.png)
+![memory addressing results](docs/screenshots/Screenshot%202026-12-23%20at%2021.49.35.png)
 
 ## D. Processor Flags
 | Operation | Result | ZF | CF | SF | OF |
